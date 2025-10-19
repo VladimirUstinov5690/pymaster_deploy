@@ -23,9 +23,9 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = 'django-insecure-!)24dxtq2t22o!-h)bham9_zsy&u&0lbj1%f2frhox##mso&wk'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+DEBUG = False
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['127.0.0.1', 'localhost', '217.26.26.220', 'pylearning.ru', 'www.pylearning.ru']
 
 
 # Application definition
@@ -76,8 +76,12 @@ WSGI_APPLICATION = 'python_learning_site.wsgi.application'
 
 DATABASES = {
     'default': {
-        'ENGINE': 'django.db.backends.sqlite3',
-        'NAME': BASE_DIR / 'db.sqlite3',
+        'ENGINE': 'django.db.backends.postgresql',
+        'NAME': 'pymaster_db',
+        'USER': 'pymaster_user',
+        'PASSWORD': 'strong_password',
+        'HOST': 'localhost',
+        'PORT': '5432',
     }
 }
 
